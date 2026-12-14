@@ -1,12 +1,6 @@
 @use "../../abstracts/_variables" as *;
 @use "../../abstracts/_mixins" as *;
 
-// ==========================================================================
-// Block: trips ("Вдохновись идеями для поездок")
-// padding-top 48 (до заголовка), 24 (заголовок → фильтры), 24 (фильтры →
-// карточки), padding-bottom 64 (после карточек).
-// ==========================================================================
-
 .trips {
   padding-top: 46px;
   padding-bottom: 64px;
@@ -47,6 +41,12 @@
   position: relative;
 }
 
+.trips__card-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
 .trips__list {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 346px));
@@ -58,7 +58,7 @@
     gap: 24px;
     @include carousel-list;
 
-    > li {
+    >li {
       flex: 0 0 300px;
     }
   }
@@ -66,7 +66,7 @@
   @include mobile {
     gap: 16px;
 
-    > li {
+    >li {
       flex-basis: 260px;
     }
   }
