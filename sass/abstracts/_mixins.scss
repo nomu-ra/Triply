@@ -1,10 +1,5 @@
 @use "variables" as *;
 
-// ==========================================================================
-// Mixins
-// ==========================================================================
-
-// Медиа-запросы (mobile-first: содержимое применяется НАЧИНАЯ с указанной ширины и уже)
 @mixin laptop {
   @media (max-width: #{$bp-laptop}) {
     @content;
@@ -23,7 +18,6 @@
   }
 }
 
-// Широкий экран: здесь повторяются выносы за сетку, которые есть в макете
 @mixin desktop-wide {
   @media (min-width: #{$bp-desktop-wide}) {
     @content;
@@ -36,7 +30,6 @@
   }
 }
 
-// Обрезка многострочного текста
 @mixin line-clamp($lines: 2) {
   display: -webkit-box;
   -webkit-line-clamp: $lines;
@@ -44,14 +37,12 @@
   overflow: hidden;
 }
 
-// Флекс-центрирование
 @mixin flex-center {
   display: flex;
   align-items: center;
   justify-content: center;
 }
 
-// Круглая стрелка карусели (листает карточки по горизонтали)
 @mixin carousel-arrow {
   @include button-reset;
   @include flex-center;
@@ -77,7 +68,6 @@
   }
 }
 
-// Список карточек, который листается по горизонтали
 @mixin carousel-list {
   display: flex;
   overflow-x: auto;
@@ -95,7 +85,6 @@
   }
 }
 
-// Сброс кнопки
 @mixin button-reset {
   border: none;
   background: none;
@@ -106,7 +95,6 @@
   color: inherit;
 }
 
-// Видно только для скринридеров
 @mixin visually-hidden {
   position: absolute;
   width: 1px;

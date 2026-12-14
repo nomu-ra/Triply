@@ -1,13 +1,6 @@
 @use "../../abstracts/_variables" as *;
 @use "../../abstracts/_mixins" as *;
 
-// ==========================================================================
-// Block: hero
-// Точные отступы сверены с Figma: контейнер начинается через 19px после
-// header (y=119 при header h=100), содержимое центрировано по вертикали
-// блоком высотой 309px (113 + 10 + 62 + 52 + 72).
-// ==========================================================================
-
 .hero {
   padding-top: 19px;
 
@@ -16,10 +9,6 @@
   }
 }
 
-// Фото и текстовый блок уложены в одну ячейку grid (grid-area: 1 / 1) вместо
-// position:absolute. Вертикальное центрирование контента — align-items:center
-// на контейнере (замена top:50%+translateY(-50%)); левый отступ — justify-self:start
-// + margin-left (замена left:122px).
 .hero__container {
   display: grid;
   grid-template-columns: 1fr;
@@ -71,8 +60,8 @@
   font-size: 48px;
   line-height: 56px;
   color: $color-white;
-  max-width: 417px; // по Figma заголовок уже, чем подзаголовок (417 vs 497)
-  margin-bottom: 10px; // ровно как в макете: зазор между заголовком и подзаголовком
+  max-width: 417px; 
+  margin-bottom: 10px; 
 
   @include tablet {
     font-size: 36px;
@@ -90,8 +79,8 @@
   font-size: 24px;
   line-height: 31px;
   color: $color-white;
-  max-width: 497px; // по Figma подзаголовок шире заголовка (497 vs 417)
-  margin-bottom: 52px; // зазор между подзаголовком и формой поиска
+  max-width: 497px; 
+  margin-bottom: 52px; 
 
   @include tablet {
     font-size: 18px;

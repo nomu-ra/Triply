@@ -96,7 +96,6 @@
 
 .footer__main {
   display: grid;
-  // about | gap142 внутри трека company | gap56 внутри трека support | gap178 внутри трека app
   grid-template-columns: minmax(0, 488fr) minmax(0, 244fr) minmax(0, 366fr) minmax(0, 102fr);
   padding: 24px 0 56px;
 

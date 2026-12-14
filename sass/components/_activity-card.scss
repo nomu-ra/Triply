@@ -1,9 +1,5 @@
 @use "../abstracts/_variables" as *;
 
-// ==========================================================================
-// Block: activity-card
-// ==========================================================================
-
 .activity-card {
   display: flex;
   flex-direction: column;
@@ -30,7 +26,6 @@
   overflow-wrap: break-word;
 }
 
-// Ширина текстовых блоков как в макете: от неё зависят переносы строк
 .activity-card:nth-child(1) .activity-card__text {
   max-width: 216px;
 }

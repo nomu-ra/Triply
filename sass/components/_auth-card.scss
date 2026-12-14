@@ -98,14 +98,12 @@
   border-radius: 24px;
   transition: background-color $transition-base, color $transition-base;
 
-  // Неактивна, пока не заполнены оба поля (почта и пароль) — см. js/main.js
   &:disabled {
     color: #8a8a8a;
     background-color: #e6e6e6;
     cursor: not-allowed;
   }
 
-  // Активна, когда оба поля заполнены
   &:not(:disabled) {
     color: $color-white;
     background-color: $color-primary;

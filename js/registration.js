@@ -1,13 +1,11 @@
-// Кнопка "Войти" становится активной, только когда заполнены оба поля —
-// почта и пароль.
 document.addEventListener('DOMContentLoaded', function () {
-  var emailInput = document.getElementById('loginEmail');
-  var passwordInput = document.getElementById('loginPassword');
-  var submitBtn = document.getElementById('loginSubmit');
+  const emailInput = document.getElementById('loginEmail');
+  const passwordInput = document.getElementById('loginPassword');
+  const submitBtn = document.getElementById('loginSubmit');
 
   if (emailInput && passwordInput && submitBtn) {
-    var toggleSubmit = function () {
-      var isFilled = emailInput.value.trim() !== '' && passwordInput.value.trim() !== '';
+    const toggleSubmit = function () {
+      const isFilled = emailInput.value.trim() !== '' && passwordInput.value.trim() !== '';
       submitBtn.disabled = !isFilled;
     };
 

@@ -53,7 +53,6 @@
   justify-content: space-between;
   gap: 81px;
 
-  // На планшете и телефоне карточки выстраиваются в ленту и листаются
   @include tablet {
     gap: 24px;
     @include carousel-list;
@@ -72,7 +71,6 @@
   }
 }
 
-// Стрелки нужны только там, где карточки не помещаются в ряд
 .trips__arrow {
   @include carousel-arrow;
 

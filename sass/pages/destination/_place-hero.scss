@@ -111,8 +111,6 @@
   color: $color-black;
 }
 
-// --- Галерея ---
-
 .place-hero__gallery {
   width: 100%;
   max-width: 450px;
@@ -149,8 +147,6 @@
 .place-hero__slider-controls {
   display: none;
 }
-
-// --- Мобильный слайдер ---
 
 @media (max-width: 767px) {
   .place-hero__gallery {

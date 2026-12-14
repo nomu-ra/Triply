@@ -1,10 +1,6 @@
 @use "../abstracts/_variables" as *;
 @use "../abstracts/_mixins" as *;
 
-// ==========================================================================
-// Base
-// ==========================================================================
-
 body {
   font-family: $font-primary;
   font-weight: $fw-regular;
@@ -19,7 +15,6 @@ body {
   padding-inline: $container-padding;
 }
 
-// Утилита для скрытия визуально (доступность)
 .visually-hidden {
   @include visually-hidden;
 }

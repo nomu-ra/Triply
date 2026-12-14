@@ -1,10 +1,6 @@
 @use "../../abstracts/_variables" as *;
 @use "../../abstracts/_mixins" as *;
 
-// ==========================================================================
-// Block: hotels ("Популярные отели")
-// ==========================================================================
-
 .hotels {
   padding: 48px 0 43px;
   background-color: $color-primary-bg;
@@ -33,7 +29,6 @@
   justify-content: space-between;
   gap: 30px;
 
-  // На планшете и телефоне карточки выстраиваются в ленту и листаются
   @include tablet {
     gap: 24px;
     @include carousel-list;
@@ -52,7 +47,6 @@
   }
 }
 
-// Стрелки нужны только там, где карточки не помещаются в ряд
 .hotels__arrow {
   @include carousel-arrow;
 

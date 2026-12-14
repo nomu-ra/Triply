@@ -1,11 +1,6 @@
 @use "../abstracts/_variables" as *;
 @use "../abstracts/_mixins" as *;
 
-// ==========================================================================
-// Block: hotel-card
-// Все слои уложены через CSS Grid stacking (grid-area:1/1) — без absolute.
-// ==========================================================================
-
 .hotel-card {
   display: flex;
   flex-direction: column;
@@ -17,10 +12,6 @@
 
 .hotel-card__media {
   display: grid;
-  // minmax(0, 1fr) вместо 1fr — иначе по умолчанию min-height:auto
-  // у grid-элемента с картинкой внутри "раздувает" трек до
-  // естественных пропорций изображения (баг с любой img внутри
-  // grid-стека + aspect-ratio на контейнере).
   grid-template-columns: minmax(0, 1fr);
   grid-template-rows: minmax(0, 1fr);
   width: 100%;

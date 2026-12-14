@@ -1,6 +1,4 @@
-
 document.addEventListener('DOMContentLoaded', function () {
-  // Карусели
   initCarousel(
     '.destinations__list',
     '.destinations__arrow--prev',
@@ -13,7 +11,6 @@ document.addEventListener('DOMContentLoaded', function () {
     '.trips__arrow--next'
   );
 
-  // Фильтрация карточек
   const filterTabs = document.querySelectorAll('.trips__filters .btn');
   const tripsCards = document.querySelectorAll('.trips__list > li');
 
@@ -24,7 +21,6 @@ document.addEventListener('DOMContentLoaded', function () {
 
         const selectedCategory = tab.dataset.filter;
 
-        // Обновление активной кнопки
         filterTabs.forEach(function (button) {
           button.classList.remove('btn--primary');
           button.classList.add('btn--outline');
@@ -33,7 +29,6 @@ document.addEventListener('DOMContentLoaded', function () {
         tab.classList.remove('btn--outline');
         tab.classList.add('btn--primary');
 
-        // Отображение подходящих карточек
         tripsCards.forEach(function (card) {
           const categories = card.dataset.category.split(' ');
 
