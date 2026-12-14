@@ -1,0 +1,90 @@
+@use "../../abstracts/_variables" as *;
+@use "../../abstracts/_mixins" as *;
+
+// ==========================================================================
+// Block: destinations ("Популярные направления")
+// Внутри цветного блока: padding-top 48 (до заголовка), gap 24 (заголовок →
+// карточки), padding-bottom 64 (после карточек до конца блока).
+// ==========================================================================
+
+.destinations {
+  padding-top: 48px;
+  padding-bottom: 64px;
+  background-color: $color-primary-bg;
+
+  @include mobile {
+    padding-top: 32px;
+    padding-bottom: 40px;
+  }
+}
+
+.destinations__title {
+  font-weight: $fw-bold;
+  font-size: 32px;
+  line-height: 39px;
+  color: $color-heading;
+  margin-left: 2px;
+  margin-bottom: 24px;
+
+  @include tablet {
+    font-size: 26px;
+    line-height: 1.2;
+  }
+
+  @include mobile {
+    font-size: 22px;
+    margin-bottom: 16px;
+  }
+}
+
+// Стрелки + список — обычный flex-ряд, без absolute-позиционирования.
+.destinations__carousel {
+  position: relative;
+  padding-left: 2px;
+}
+
+.destinations__list {
+  gap: 22px;
+  flex: 1 1 auto;
+  min-width: 0;
+  @include carousel-list;
+
+  > li {
+    flex: 0 0 222px;
+  }
+
+  @include mobile {
+    gap: 12px;
+
+    > li {
+      flex-basis: 200px;
+    }
+  }
+}
+
+// Стрелки видны только на десктопе — на планшете/мобильном список
+// возвращается к обычной сетке (пиксель-перфект по брейкпоинтам сохранён).
+.destinations__arrow {
+  @include carousel-arrow;
+}
+
+.destinations__arrow--prev {
+  left: 8px;
+
+  @media (min-width: 1400px) {
+    left: -84px;
+  }
+}
+
+.destinations__arrow--next {
+  right: 8px;
+
+  @media (min-width: 1400px) {
+    right: -84px;
+  }
+}
+
+.destinations__arrow-icon {
+  width: 20px;
+  height: 20px;
+}

@@ -1,0 +1,79 @@
+@use "sass:color";
+@use '../abstracts/mixins' as *;
+@use '../abstracts/variables' as *;
+
+.search-form {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 468px;
+  height: 72px;
+  padding: 0 11px 0 24px;
+  background-color: $color-white;
+  border-radius: $radius-md;
+  overflow: hidden;
+
+  @include mobile {
+    height: 60px;
+    padding: 0 8px 0 16px;
+  }
+}
+
+.search-form__input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  font-family: $font-primary;
+  font-size: 16px;
+  color: $color-text;
+
+  &::placeholder {
+    color: $color-text-muted;
+  }
+
+  @include mobile {
+    font-size: 14px;
+  }
+}
+
+.search-form__submit {
+  @include button-reset;
+  @include flex-center;
+  flex-shrink: 0;
+  width: 50px;
+  height: 50px;
+  margin-left: 12px;
+  background-color: $color-primary;
+  border-radius: $radius-round;
+  transition: background-color $transition-base;
+
+  &:hover {
+    background-color: color.adjust($color-primary, $lightness: -6%);
+  }
+
+  @include mobile {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+.search-form__icon {
+  width: 29px;
+  height: 29px;
+
+  @include mobile {
+    width: 22px;
+    height: 22px;
+  }
+}
+
+.search-form--outline {
+  max-width: 589px;
+  padding: 0 20px 0 24px;
+  border: 1px solid $color-primary;
+
+  @include mobile {
+    padding: 0 8px 0 16px;
+  }
+}

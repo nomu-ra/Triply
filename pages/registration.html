@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Triply — Вход</title>
+  <meta name="description" content="Войдите в Triply, чтобы найти больше идей специально для вас">
+  <link rel="stylesheet" href="../css/main.css">
+</head>
+<body>
+
+  <main class="login">
+    <div class="login__panel">
+      <a href="../index.html" class="login__back">
+        <img src="../img/icons/icon-arrow-back.svg" alt="" class="login__back-icon">
+        Вернуться на Главную
+      </a>
+
+      <div class="login__body">
+        <h1 class="login__heading">Добро пожаловать в <span class="login__accent">Triply</span></h1>
+        <p class="login__subheading">Войдите, чтобы найти больше идей специально для вас</p>
+
+        <form class="login-form" action="#" method="post">
+          <div class="login-form__field">
+            <label for="loginEmail" class="login-form__label">Адрес электронной почты</label>
+            <input type="email" id="loginEmail" name="email" class="login-form__input" placeholder="Введите адрес электронной почты">
+          </div>
+
+          <div class="login-form__field">
+            <label for="loginPassword" class="login-form__label">Пароль</label>
+            <input type="password" id="loginPassword" name="password" class="login-form__input" placeholder="Создайте пароль">
+          </div>
+
+          <a href="404.html" class="login-form__forgot">Забыли пароль?</a>
+
+          <button type="submit" class="login-form__submit" id="loginSubmit" disabled>Войти</button>
+
+          <p class="login-form__divider">ИЛИ</p>
+
+          <button type="button" class="login-form__google-btn">Войти через Google</button>
+        </form>
+
+        <p class="login__footer"><span>У вас еще нет Triply?</span> <a href="404.html" class="login__footer-link">Присоединяйтесь бесплатно</a></p>
+      </div>
+    </div>
+
+    <div class="login__media">
+      <img src="../img/registration/login-media.jpg" alt="" class="login__media-img">
+    </div>
+  </main>
+
+  <script src="../js/registration.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 346 318" width="346" height="318" role="img" aria-label="Пустая карточка">
+  <rect width="346" height="318" fill="#E9E9E9"/>
+  <rect x="103" y="99" width="140" height="120" rx="8" fill="none" stroke="#DBDBDB" stroke-width="3"/>
+  <circle cx="140" cy="135" r="12" fill="#DBDBDB"/>
+  <path d="M103 205 L150 160 L180 190 L210 165 L243 200 L243 219 L103 219 Z" fill="#DBDBDB"/>
+</svg>

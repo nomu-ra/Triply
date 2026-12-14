@@ -1,0 +1,50 @@
+@use "../../abstracts/_variables" as *;
+@use "../../abstracts/_mixins" as *;
+
+// ==========================================================================
+// Block: activities ("Чем заняться")
+// ==========================================================================
+
+.activities {
+  padding: 48px 0;
+}
+
+.activities__title {
+  font-weight: $fw-bold;
+  font-size: 32px;
+  line-height: normal;
+  color: $color-black;
+  margin-bottom: 40px;
+
+  @include desktop-wide {
+    margin-left: -1px;
+  }
+
+  @include mobile {
+    font-size: 24px;
+    margin-bottom: 24px;
+  }
+}
+
+.activities__list {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 62px;
+
+  @include desktop-wide {
+    margin-left: -1px;
+  }
+
+  @include laptop {
+    gap: 24px;
+  }
+
+  @include tablet {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  @include mobile {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+}

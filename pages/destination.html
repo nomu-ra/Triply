@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Triply — Рим, Италия</title>
+  <meta name="description"
+    content="Рим, Италия — вечный город с богатой историей, потрясающей архитектурой и невероятной атмосферой">
+  <link rel="stylesheet" href="../css/main.css">
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="container header__container">
+      <a href="index.html" class="header__logo"><img src="../img/icons/logoo.svg" alt=""></a>
+
+      <input type="checkbox" id="burgerToggle" class="header__burger-checkbox visually-hidden">
+
+      <nav class="header__nav" id="headerNav">
+        <ul class="header__list">
+          <li class="header__item">
+            <a href="../index.html" class="header__nav-link">Главная</a>
+          </li>
+          <li class="header__item">
+            <a href="directions.html" class="header__nav-link">Направления</a>
+          </li>
+          <li class="header__item">
+            <a href="404.html" class="header__nav-link">Планировщик</a>
+          </li>
+          <li class="header__item">
+            <a href="404.html" class="header__nav-link">Журнал</a>
+          </li>
+          <li class="header__item">
+            <a href="404.html" class="header__nav-link">О нас</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <button type="button" class="header__action-btn" aria-label="Избранное">
+          <img src="../img/icons/icon-heart.svg" alt="" class="header__wishlist-icon">
+        </button>
+        <a href="registration.html" class="header__profile">
+          <img src="../img/common/profile.jpg" alt="Профиль пользователя">
+        </a>
+        <label for="burgerToggle" class="header__action-btn header__burger" aria-label="Открыть меню">
+          <img src="../img/icons/icon-menu.svg" alt="" class="header__burger-icon">
+        </label>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Хлебные крошки">
+        <a href="../index.html" class="breadcrumb__link">Главная</a>
+        <span>/</span>
+        <a href="directions.html" class="breadcrumb__link">Направление</a>
+        <span>/</span>
+        <span class="breadcrumb__link">Италия</span>
+        <span>/</span>
+        <span class="breadcrumb__current">Рим</span>
+      </nav>
+
+      <section class="place-hero">
+        <div class="place-hero__details">
+          <h1 class="place-hero__title">Рим, Италия</h1>
+          <p class="place-hero__description">Вечный город с богатой историей, потрясающей архитектурой и невероятной
+            атмосферой</p>
+
+          <div class="place-hero__rating">
+            <svg class="place-hero__rating-icon" viewBox="0 0 30 30" fill="currentColor"
+              xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path
+                d="M18.0375 12.5L15 2.5L11.9625 12.5H2.5L10.225 18.0125L7.2875 27.5L15 21.6375L22.725 27.5L19.7875 18.0125L27.5 12.5H18.0375Z" />
+            </svg>
+            <p class="place-hero__rating-text"><span class="place-hero__rating-value">4,8</span> (129 отзывов)</p>
+          </div>
+
+          <div class="place-hero__separator"></div>
+
+          <div class="place-hero__info">
+            <div class="place-hero__info-item">
+              <span class="place-hero__info-label">Язык</span>
+              <span class="place-hero__info-value">Итальянский</span>
+            </div>
+            <div class="place-hero__info-item">
+              <span class="place-hero__info-label">Валюта</span>
+              <span class="place-hero__info-value">EUR (€)</span>
+            </div>
+            <div class="place-hero__info-item">
+              <span class="place-hero__info-label">Лучшее время</span>
+              <span class="place-hero__info-value">Апрель - Июнь</span>
+            </div>
+            <div class="place-hero__info-item">
+              <span class="place-hero__info-label">Виза</span>
+              <span class="place-hero__info-value">Требуется</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="place-hero__gallery">
+          <div class="place-hero__gallery-track">
+            <div class="place-hero__slide">
+              <img src="../img/destination/place-main.jpg" alt="Рим, Италия">
+            </div>
+
+            <div class="place-hero__slide">
+              <img src="../img/destination/place-thumb-1.jpg" alt="Достопримечательность Рима">
+            </div>
+
+            <div class="place-hero__slide">
+              <img src="../img/destination/place-thumb-2.jpg" alt="Пантеон">
+            </div>
+
+            <div class="place-hero__slide">
+              <img src="../img/destination/place-thumb-3.jpg" alt="Рим">
+            </div>
+
+            <div class="place-hero__slide">
+              <img src="../img/destination/place-thumb-4.jpg" alt="Рим">
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section class="activities">
+      <div class="container">
+        <h2 class="activities__title">Чем заняться</h2>
+
+        <div class="activities__list">
+          <div class="activity-card">
+            <p class="activity-card__title">Достопримечательности</p>
+            <p class="activity-card__text">Исследуйте историю и культуру</p>
+          </div>
+          <div class="activity-card">
+            <p class="activity-card__title">Еда и рестораны</p>
+            <p class="activity-card__text">Попробуйте местную кухню</p>
+          </div>
+          <div class="activity-card">
+            <p class="activity-card__title">Шоппинг</p>
+            <p class="activity-card__text">Лучшие магазины и рынки</p>
+          </div>
+          <div class="activity-card">
+            <p class="activity-card__title">Развлечения</p>
+            <p class="activity-card__text">Экскурсии и активный отдых</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="hotels">
+      <div class="container">
+        <h2 class="hotels__title">Популярные отели</h2>
+
+        <div class="hotels__carousel">
+          <button type="button" class="hotels__arrow hotels__arrow--prev" aria-label="Предыдущие отели">
+            <svg class="hotels__arrow-icon" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true">
+              <path d="M12.5 15L7.5 10L12.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </button>
+
+          <div class="hotels__list">
+            <div class="hotel-card">
+              <div class="hotel-card__media">
+                <img src="../img/destination/hotel-1.jpg" alt="Hotel Artemide" class="hotel-card__image">
+                <button type="button" class="hotel-card__like" aria-label="В избранное" aria-pressed="false">
+                  <img src="../img/icons/icon-heart-card.svg" alt="" class="hotel-card__like-icon">
+                </button>
+              </div>
+              <div class="hotel-card__body">
+                <p class="hotel-card__name">Hotel Artemide</p>
+                <p class="hotel-card__price">от 6 700₽ / ночь</p>
+                <div class="hotel-card__rating">
+                  <span class="hotel-card__score">4.8</span>
+                  <span class="hotel-card__rating-text">Превосходно</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="hotel-card">
+              <div class="hotel-card__media">
+                <img src="../img/destination/hotel-2.jpg" alt="Albergo del Senato" class="hotel-card__image">
+                <button type="button" class="hotel-card__like" aria-label="В избранное" aria-pressed="false">
+                  <img src="../img/icons/icon-heart-card.svg" alt="" class="hotel-card__like-icon">
+                </button>
+              </div>
+              <div class="hotel-card__body">
+                <p class="hotel-card__name">Albergo del Senato</p>
+                <p class="hotel-card__price">от 6 700₽ / ночь</p>
+                <div class="hotel-card__rating">
+                  <span class="hotel-card__score">4.8</span>
+                  <span class="hotel-card__rating-text">Превосходно</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="hotel-card">
+              <div class="hotel-card__media">
+                <img src="../img/destination/hotel-3.jpg" alt="Hotel Colosseum" class="hotel-card__image">
+                <button type="button" class="hotel-card__like" aria-label="В избранное" aria-pressed="false">
+                  <img src="../img/icons/icon-heart-card.svg" alt="" class="hotel-card__like-icon">
+                </button>
+              </div>
+              <div class="hotel-card__body">
+                <p class="hotel-card__name">Hotel Colosseum</p>
+                <p class="hotel-card__price">от 6 700₽ / ночь</p>
+                <div class="hotel-card__rating">
+                  <span class="hotel-card__score">4.5</span>
+                  <span class="hotel-card__rating-text">Превосходно</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <button type="button" class="hotels__arrow hotels__arrow--next" aria-label="Следующие отели">
+            <svg class="hotels__arrow-icon" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true">
+              <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__newsletter">
+        <p class="footer__newsletter-title">Получайте вдохновение и лучшие предложения</p>
+
+        <form class="footer__subscribe-form" action="#" method="post">
+          <label for="footerEmail" class="visually-hidden">Введите ваш e-mail</label>
+          <input type="email" id="footerEmail" name="email" class="footer__subscribe-input"
+            placeholder="Введите ваш  e-mail">
+          <button type="submit" class="footer__subscribe-btn">Подписаться</button>
+        </form>
+      </div>
+
+      <div class="footer__main">
+        <div class="footer__about">
+          <p class="footer__about-text"><span class="footer__logo-name">Triply</span> - ваш надежный помощник в
+            планировании путешествий мечты.</p>
+          <div class="footer__socials">
+            <a href="404.html" class="footer__social-link" aria-label="Мы в Instagram">
+              <img src="../img/icons/icon-social-2.svg" alt="">
+            </a>
+            <a href="404.html" class="footer__social-link" aria-label="Мы в Telegram">
+              <img src="../img/icons/icon-social-1.svg" alt="">
+            </a>
+            <a href="404.html" class="footer__social-link" aria-label="Мы в Twitter">
+              <img src="../img/icons/logo-footer.svg" alt="">
+            </a>
+          </div>
+        </div>
+
+        <div class="footer__column footer__column--company">
+          <p class="footer__column-title">Компания</p>
+          <ul class="footer__column-list">
+            <li><a href="404.html" class="footer__column-link">О нас</a></li>
+            <li><a href="404.html" class="footer__column-link">Блог</a></li>
+            <li><a href="404.html" class="footer__column-link">Карьера</a></li>
+            <li><a href="404.html" class="footer__column-link">Контакты</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__column">
+          <p class="footer__column-title">Поддержка</p>
+          <ul class="footer__column-list">
+            <li><a href="404.html" class="footer__column-link">Помощь</a></li>
+            <li><a href="404.html" class="footer__column-link">Условия использования</a></li>
+            <li><a href="404.html" class="footer__column-link">Конфиденциальность</a></li>
+            <li><a href="404.html" class="footer__column-link">Возврат средств</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__column footer__column--app">
+          <p class="footer__column-title">Приложение</p>
+          <ul class="footer__column-list">
+            <li><a href="404.html" class="footer__column-link">App Store</a></li>
+            <li><a href="404.html" class="footer__column-link">Google Play</a></li>
+            <li><a href="404.html" class="footer__column-link">AppGallery</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copyright">© 2026 MFolder. All rights reserved. Privacy Policy • Terms of Service • by
+          no_omura</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/favorites.js"></script>
+  <script src="../js/carousel.js"></script>
+  <script src="../js/destination.js"></script>
+  <script src="../js/gallery-slider.js"></script>
+</body>
+
+</html>

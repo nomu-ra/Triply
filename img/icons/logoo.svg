@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_Слой_2" data-name="Слой 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 790.03 234.34">
+  <defs>
+    <style>
+      .cls-1 {
+        letter-spacing: .23em;
+      }
+
+      .cls-2 {
+        fill: #51d0c9;
+        fill-rule: evenodd;
+      }
+
+      .cls-2, .cls-3 {
+        stroke-width: 0px;
+      }
+
+      .cls-4 {
+        letter-spacing: .19em;
+      }
+
+      .cls-5 {
+        letter-spacing: .19em;
+      }
+
+      .cls-6 {
+        letter-spacing: .23em;
+      }
+
+      .cls-7 {
+        letter-spacing: .21em;
+      }
+
+      .cls-8 {
+        letter-spacing: 0em;
+      }
+
+      .cls-9 {
+        letter-spacing: .19em;
+      }
+
+      .cls-10 {
+        font-family: ArialMT, Arial;
+        font-size: 31px;
+      }
+
+      .cls-10, .cls-3, .cls-11 {
+        fill: #1237d5;
+      }
+
+      .cls-10, .cls-11 {
+        isolation: isolate;
+      }
+
+      .cls-12 {
+        letter-spacing: -.09em;
+      }
+
+      .cls-11 {
+        font-family: Arial-BoldMT, Arial;
+        font-size: 174px;
+        font-weight: 700;
+      }
+
+      .cls-13 {
+        letter-spacing: -.01em;
+      }
+    </style>
+  </defs>
+  <g id="_Слой_1-2" data-name="Слой 1">
+    <path class="cls-2" d="M71.85,13.39C32.02,13.39,0,45.4,0,85.23c0,20.85,8.56,38.34,19.36,56.58l48.02,78.92c2.98,4.72,5.96,4.72,8.93,0l48.02-78.92c10.8-18.24,19.36-35.74,19.36-56.58,0-39.83-32.02-71.85-71.85-71.85ZM71.85,48.01c-20.47,0-37.23,16.75-37.23,37.23s16.75,37.23,37.23,37.23,37.23-16.75,37.23-37.23-16.75-37.23-37.23-37.23Z"/>
+    <path class="cls-3" d="M71.85,88.15l101.64-49.23-54,92.64-15.35-27.53-32.29-15.88Z"/>
+    <text class="cls-11" transform="translate(181.47 149.28)"><tspan class="cls-8" x="0" y="0">TRIP</tspan><tspan class="cls-12" x="399.82" y="0">L</tspan><tspan class="cls-13" x="491.01" y="0">Y</tspan></text>
+    <text class="cls-10" transform="translate(174.07 224.28)"><tspan class="cls-6" x="0" y="0">ТУРИ</tspan><tspan class="cls-9" x="109.49" y="0">С</tspan><tspan class="cls-6" x="137.82" y="0">ТИЧЕС</tspan><tspan class="cls-7" x="277.64" y="0">К</tspan><tspan class="cls-6" x="302.32" y="0">ОЕ АГЕНТ</tspan><tspan class="cls-5" x="510.99" y="0">С</tspan><tspan class="cls-1" x="539.32" y="0">Т</tspan><tspan class="cls-4" x="565.23" y="0">В</tspan><tspan class="cls-1" x="591.85" y="0">О</tspan></text>
+  </g>
+</svg>

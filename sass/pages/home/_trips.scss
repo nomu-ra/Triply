@@ -1,0 +1,95 @@
+@use "../../abstracts/_variables" as *;
+@use "../../abstracts/_mixins" as *;
+
+// ==========================================================================
+// Block: trips ("Вдохновись идеями для поездок")
+// padding-top 48 (до заголовка), 24 (заголовок → фильтры), 24 (фильтры →
+// карточки), padding-bottom 64 (после карточек).
+// ==========================================================================
+
+.trips {
+  padding-top: 46px;
+  padding-bottom: 64px;
+
+  @include mobile {
+    padding-top: 32px;
+    padding-bottom: 40px;
+  }
+}
+
+.trips__title {
+  font-weight: $fw-bold;
+  font-size: 32px;
+  line-height: normal;
+  color: $color-black;
+  margin-bottom: 24px;
+
+  @include tablet {
+    font-size: 26px;
+    line-height: 1.2;
+  }
+
+  @include mobile {
+    font-size: 22px;
+    margin-bottom: 16px;
+  }
+}
+
+.trips__filters {
+  margin-bottom: 24px;
+
+  @include mobile {
+    margin-bottom: 20px;
+  }
+}
+
+.trips__carousel {
+  position: relative;
+}
+
+.trips__list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 346px));
+  justify-content: space-between;
+  gap: 81px;
+
+  // На планшете и телефоне карточки выстраиваются в ленту и листаются
+  @include tablet {
+    gap: 24px;
+    @include carousel-list;
+
+    > li {
+      flex: 0 0 300px;
+    }
+  }
+
+  @include mobile {
+    gap: 16px;
+
+    > li {
+      flex-basis: 260px;
+    }
+  }
+}
+
+// Стрелки нужны только там, где карточки не помещаются в ряд
+.trips__arrow {
+  @include carousel-arrow;
+
+  @media (min-width: #{$bp-tablet + 1}) {
+    display: none;
+  }
+}
+
+.trips__arrow--prev {
+  left: 8px;
+}
+
+.trips__arrow--next {
+  right: 8px;
+}
+
+.trips__arrow-icon {
+  width: 20px;
+  height: 20px;
+}

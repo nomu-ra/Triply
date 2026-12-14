@@ -1,0 +1,36 @@
+@use "../abstracts/_variables" as *;
+@use "../abstracts/_mixins" as *;
+
+// ==========================================================================
+// Block: breadcrumb
+// ==========================================================================
+
+.breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+  line-height: 24px;
+  color: #a0a0a0;
+  margin: 40px 0;
+
+  @include mobile {
+    font-size: 14px;
+    margin: 24px 0;
+  }
+}
+
+.breadcrumb__link {
+  color: #a0a0a0;
+  transition: color $transition-base;
+
+  &:hover {
+    color: $color-primary;
+  }
+}
+
+.breadcrumb__current {
+  font-weight: $fw-bold;
+  color: #a0a0a0;
+}

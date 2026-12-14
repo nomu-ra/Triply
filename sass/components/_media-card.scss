@@ -1,0 +1,157 @@
+@use "../abstracts/_variables" as *;
+@use "../abstracts/_mixins" as *;
+
+// ==========================================================================
+// Block: media-card
+// Переиспользуемая карточка с фоновым изображением, градиентом и подписью.
+// Используется в блоках "Популярные направления" (--sm, 222×281) и
+// "Вдохновись идеями" (--lg, 346×318).
+//
+// Отступы градиента/подписи заданы в % от размера карточки (а не в px) —
+// так пропорции остаются точными в макете (1440) и не "уезжают" при
+// уменьшении карточки на брейкпоинтах, т.к. aspect-ratio сохраняется.
+// ==========================================================================
+
+// Все слои карточки (фото, градиент, подпись, кнопка "лайк") уложены в
+// ОДНУ ячейку CSS Grid (grid-area: 1 / 1) — так они накладываются друг на
+// друга без position:absolute. Положение внутри ячейки — через
+// align-self/justify-self и margin (проценты margin считаются от ширины
+// блока, поэтому вертикальные отступы из макета, заданные в % от высоты,
+// пересчитаны в % от ширины — это безопасно, т.к. у карточки фиксированный
+// aspect-ratio и % от ширины даёт тот же пиксельный отступ на любом брейкпоинте).
+.media-card {
+  display: grid;
+  // minmax(0, 1fr) вместо 1fr — иначе по умолчанию min-height:auto у
+  // grid-элемента с картинкой внутри может "раздуть" трек до собственных
+  // пропорций изображения, если они отличаются от aspect-ratio карточки
+  // (баг встретился на карточках отелей страницы Рима — см. hotel-card).
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr);
+  width: 100%;
+  border-radius: $radius-lg;
+  overflow: hidden;
+  background-color: $color-white;
+}
+
+.media-card__image {
+  grid-area: 1 / 1;
+  display: block;
+  min-width: 0;
+  min-height: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+// Доп. декоративный слой изображения (коллаж), см. карточку "Идея для поездки 1"
+.media-card__image--overlay {
+  grid-area: 1 / 1;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  mix-blend-mode: normal;
+}
+
+.media-card__overlay {
+  grid-area: 1 / 1;
+  // background задаётся в модификаторах (--sm/--lg): точка начала градиента
+  // из макета (top: X%) встроена прямо в стоп-точки, т.к. слой теперь
+  // растянут на всю карточку (grid stretch), а не начинается с отступа.
+  pointer-events: none;
+}
+
+.media-card__body {
+  grid-area: 1 / 1;
+  align-self: end;
+  display: flex;
+  flex-direction: column;
+  color: $color-white;
+}
+
+.media-card__title {
+  font-weight: $fw-bold;
+  font-size: 24px;
+  line-height: normal;
+
+  @include mobile {
+    font-size: 20px;
+  }
+}
+
+.media-card__subtitle {
+  font-weight: $fw-regular;
+  font-size: 20px;
+  line-height: normal;
+  margin-top: 6px;
+
+  @include mobile {
+    font-size: 16px;
+  }
+}
+
+.media-card__like {
+  @include button-reset;
+  @include flex-center;
+  grid-area: 1 / 1;
+  align-self: start;
+  justify-self: end;
+  width: 38px;
+  height: 38px;
+  margin: 16px 16px 0 0;
+}
+
+.media-card__like-icon {
+  width: 100%;
+  height: 100%;
+}
+
+// --- Модификаторы размера ---------------------------------------------
+// Проценты рассчитаны от исходных px-значений макета: sm = 222×281, lg = 346×318
+
+.media-card--sm {
+  aspect-ratio: 222 / 281;
+
+  .media-card__overlay {
+    // было top: 40.9% (115/281) у слоя с высотой (281-115)px; теперь слой
+    // растянут на всю карточку, поэтому начало градиента "встроено" стоп-точкой
+    background: linear-gradient(
+      to bottom,
+      rgba(217, 217, 217, 0) 0%,
+      rgba(217, 217, 217, 0) 40.9%,
+      rgba(163, 163, 163, 0.25) 55.7%,
+      rgba(108, 108, 108, 0.5) 70.5%,
+      rgba(54, 54, 54, 0.75) 85.2%,
+      rgba(0, 0, 0, 1) 100%
+    );
+  }
+
+  .media-card__body {
+    // лево/право: 23/222 (% от ширины — как в исходнике)
+    // низ: было bottom: 8.5% (24/281, % от высоты) → 24/222 = 10.81% (% от ширины,
+    // т.к. margin считается от ширины контейнера)
+    margin: 0 10.4% 10.81% 10.4%;
+  }
+}
+
+.media-card--lg {
+  aspect-ratio: 346 / 318;
+
+  .media-card__overlay {
+    // было top: 36.2% (115/318)
+    background: linear-gradient(
+      to bottom,
+      rgba(217, 217, 217, 0) 0%,
+      rgba(217, 217, 217, 0) 36.2%,
+      rgba(163, 163, 163, 0.25) 52.2%,
+      rgba(108, 108, 108, 0.5) 68.1%,
+      rgba(54, 54, 54, 0.75) 84.0%,
+      rgba(0, 0, 0, 1) 100%
+    );
+  }
+
+  .media-card__body {
+    // лево/право: 32/346 (% от ширины)
+    // низ: было bottom: 10.1% (32/318, % от высоты) → 32/346 = 9.25% (% от ширины)
+    margin: 0 9.2% 9.25% 9.2%;
+  }
+}

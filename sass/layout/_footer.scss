@@ -1,0 +1,211 @@
+@use "sass:color";
+@use '../abstracts/mixins' as *;
+@use '../abstracts/variables' as *;
+
+.footer {
+  position: relative;
+  background-color: $color-white;
+
+  &::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    height: 1px;
+    background-image: $gradient-divider;
+  }
+}
+
+.footer__newsletter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+  padding: 24px 0;
+
+  @include mobile {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 24px 0;
+  }
+}
+
+.footer__newsletter-title {
+  font-weight: $fw-bold;
+  font-size: 18px;
+  line-height: normal;
+  color: $color-black;
+  max-width: 468px;
+}
+
+.footer__subscribe-form {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 556px;
+  height: 64px;
+  padding: 0 12px 0 31px;
+  border: 1px solid $color-primary;
+  border-radius: $radius-md;
+
+  @include desktop-wide {
+    margin-right: -20px;
+  }
+
+  @include mobile {
+    height: 56px;
+    padding: 0 8px 0 20px;
+  }
+}
+
+.footer__subscribe-input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  font-size: 14px;
+  color: $color-text;
+
+  &::placeholder {
+    color: $color-text-placeholder;
+  }
+}
+
+.footer__subscribe-btn {
+  @include button-reset;
+  @include flex-center;
+  flex-shrink: 0;
+  width: 145px;
+  height: 38px;
+  background-color: $color-primary;
+  border-radius: $radius-sm;
+  color: $color-white;
+  font-size: 14px;
+  transition: background-color $transition-base;
+
+  &:hover {
+    background-color: color.adjust($color-primary, $lightness: -6%);
+  }
+
+  @include mobile {
+    width: auto;
+    padding: 0 16px;
+  }
+}
+
+.footer__main {
+  display: grid;
+  // about | gap142 внутри трека company | gap56 внутри трека support | gap178 внутри трека app
+  grid-template-columns: minmax(0, 488fr) minmax(0, 244fr) minmax(0, 366fr) minmax(0, 102fr);
+  padding: 24px 0 56px;
+
+  @include laptop {
+    grid-template-columns: minmax(0, 1.5fr) repeat(3, minmax(0, 1fr));
+    gap: 24px;
+  }
+
+  @include tablet {
+    grid-template-columns: 1fr 1fr;
+    gap: 24px 32px;
+  }
+
+  @include mobile {
+    grid-template-columns: 1fr;
+    padding: 24px 0;
+    gap: 24px;
+  }
+}
+
+.footer__about {
+  display: flex;
+  flex-direction: column;
+  gap: 91px;
+  max-width: 346px;
+
+  @include tablet {
+    gap: 24px;
+  }
+}
+
+.footer__about-text {
+  font-size: 16px;
+  color: $color-black;
+  line-height: 1.5;
+}
+
+.footer__logo-name {
+  font-weight: $fw-bold;
+}
+
+.footer__socials {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.footer__social-link {
+  @include flex-center;
+  height: 25px;
+}
+
+.footer__column-title {
+  font-weight: $fw-bold;
+  font-size: 16px;
+  line-height: normal;
+  color: $color-black;
+  margin-bottom: 10px;
+}
+
+.footer__column-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  line-height: 19px;
+
+  @include desktop-wide {
+    white-space: nowrap;
+  }
+}
+
+.footer__column-link {
+  font-size: 16px;
+  line-height: 19px;
+  color: $color-text-secondary;
+  transition: color $transition-base;
+
+  &:hover {
+    color: $color-primary;
+  }
+}
+
+.footer__column--company .footer__column-list {
+  padding-top: 3px;
+  gap: 7px;
+}
+
+.footer__column--app .footer__column-list {
+  @include desktop-wide {
+    padding-left: 32px;
+  }
+}
+
+.footer__column--app .footer__column-link {
+  color: $color-black;
+}
+
+.footer__bottom {
+  padding: 24px 0;
+}
+
+.footer__copyright {
+  font-family: $font-secondary;
+  font-size: 16px;
+  line-height: 25px;
+  color: $color-black;
+  text-align: center;
+
+  @include mobile {
+    font-size: 13px;
+  }
+}

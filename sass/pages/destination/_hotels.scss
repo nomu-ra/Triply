@@ -1,0 +1,75 @@
+@use "../../abstracts/_variables" as *;
+@use "../../abstracts/_mixins" as *;
+
+// ==========================================================================
+// Block: hotels ("Популярные отели")
+// ==========================================================================
+
+.hotels {
+  padding: 48px 0 43px;
+  background-color: $color-primary-bg;
+}
+
+.hotels__title {
+  font-weight: $fw-bold;
+  font-size: 32px;
+  line-height: normal;
+  color: $color-black;
+  margin-bottom: 50px;
+
+  @include mobile {
+    font-size: 24px;
+    margin-bottom: 24px;
+  }
+}
+
+.hotels__carousel {
+  position: relative;
+}
+
+.hotels__list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 360px));
+  justify-content: space-between;
+  gap: 30px;
+
+  // На планшете и телефоне карточки выстраиваются в ленту и листаются
+  @include tablet {
+    gap: 24px;
+    @include carousel-list;
+
+    > .hotel-card {
+      flex: 0 0 320px;
+    }
+  }
+
+  @include mobile {
+    gap: 16px;
+
+    > .hotel-card {
+      flex-basis: 280px;
+    }
+  }
+}
+
+// Стрелки нужны только там, где карточки не помещаются в ряд
+.hotels__arrow {
+  @include carousel-arrow;
+
+  @media (min-width: #{$bp-tablet + 1}) {
+    display: none;
+  }
+}
+
+.hotels__arrow--prev {
+  left: 8px;
+}
+
+.hotels__arrow--next {
+  right: 8px;
+}
+
+.hotels__arrow-icon {
+  width: 20px;
+  height: 20px;
+}

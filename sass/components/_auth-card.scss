@@ -1,0 +1,164 @@
+@use "sass:color";
+@use '../abstracts/mixins' as *;
+@use '../abstracts/variables' as *;
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 560px;
+  padding: 40px 68px 40px 67px;
+  background-color: $color-white;
+  border-radius: $radius-lg;
+  box-shadow: 0 0 29.2px rgba($color-primary, 0.25);
+
+  @include tablet {
+    padding: 32px;
+  }
+
+  @include mobile {
+    padding: 24px 20px;
+  }
+}
+
+.login-form__field {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-form__field + .login-form__field {
+  margin-top: 16px;
+}
+
+.login-form__label {
+  font-size: 24px;
+  line-height: normal;
+  color: $color-black;
+  margin-bottom: 8px;
+
+  @include tablet {
+    font-size: 20px;
+  }
+
+  @include mobile {
+    font-size: 18px;
+  }
+}
+
+.login-form__input {
+  width: 100%;
+  height: 72px;
+  padding-inline: 16px;
+  font-size: 20px;
+  color: $color-black;
+  background-color: $color-white;
+  border: 1px solid $color-primary;
+  border-radius: $radius-md;
+
+  &::placeholder {
+    color: #bcbcbc;
+  }
+
+  @include tablet {
+    height: 64px;
+    font-size: 18px;
+  }
+
+  @include mobile {
+    height: 56px;
+    font-size: 16px;
+    padding-inline: 16px;
+  }
+}
+
+.login-form__forgot {
+  align-self: flex-start;
+  margin-top: 4px;
+  font-size: 20px;
+  line-height: normal;
+  color: #006c69;
+
+  @include tablet {
+    font-size: 18px;
+  }
+
+  @include mobile {
+    font-size: 16px;
+  }
+}
+
+.login-form__submit {
+  @include button-reset;
+  @include flex-center;
+  width: 100%;
+  height: 64px;
+  margin-top: 24px;
+  font-weight: $fw-bold;
+  font-size: 20px;
+  border-radius: 24px;
+  transition: background-color $transition-base, color $transition-base;
+
+  // Неактивна, пока не заполнены оба поля (почта и пароль) — см. js/main.js
+  &:disabled {
+    color: #8a8a8a;
+    background-color: #e6e6e6;
+    cursor: not-allowed;
+  }
+
+  // Активна, когда оба поля заполнены
+  &:not(:disabled) {
+    color: $color-white;
+    background-color: $color-primary;
+    cursor: pointer;
+
+    &:hover {
+      background-color: color.adjust($color-primary, $lightness: -6%);
+    }
+  }
+
+  @include tablet {
+    height: 56px;
+    font-size: 18px;
+  }
+
+  @include mobile {
+    height: 52px;
+    font-size: 16px;
+  }
+}
+
+.login-form__divider {
+  font-size: 20px;
+  line-height: normal;
+  color: $color-black;
+  text-align: center;
+  margin-top: 16px;
+}
+
+.login-form__google-btn {
+  @include button-reset;
+  @include flex-center;
+  width: 100%;
+  height: 64px;
+  margin-top: 16px;
+  font-size: 20px;
+  color: $color-black;
+  background-color: $color-white;
+  border: 1px solid $color-black;
+  border-radius: 24px;
+  transition: background-color $transition-base;
+
+  &:hover {
+    background-color: rgba($color-black, 0.05);
+  }
+
+  @include tablet {
+    height: 56px;
+    font-size: 18px;
+  }
+
+  @include mobile {
+    height: 52px;
+    font-size: 16px;
+  }
+}

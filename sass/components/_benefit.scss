@@ -1,0 +1,58 @@
+@use "../abstracts/_variables" as *;
+@use "../abstracts/_mixins" as *;
+
+// ==========================================================================
+// Block: benefit
+// Точные координаты из Figma (в пределах карточки 272×110):
+// иконка — left:8 top:29 (52×52, центр по вертикали); текст — left:79 top:13.
+// ==========================================================================
+
+.benefit {
+  display: flex;
+  align-items: flex-start;
+  gap: 19px; // 79 - (8 + 52)
+  width: 100%;
+  max-width: 272px;
+  min-height: 110px;
+  padding: 13px 8px 13px 8px;
+  background-color: $color-white;
+  border-radius: 10px;
+}
+
+.benefit__icon {
+  position: relative;
+  flex-shrink: 0;
+  width: 52px;
+  height: 52px;
+  margin-top: 16px; // 29 - 13, чтобы центр иконки совпал с центром карточки
+  border-radius: $radius-round;
+  background-color: $color-primary;
+  @include flex-center;
+}
+
+.benefit__icon-symbol {
+  font-weight: $fw-bold;
+  font-size: 36px;
+  line-height: normal;
+  color: $color-white;
+}
+
+.benefit__body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.benefit__title {
+  font-weight: $fw-bold;
+  font-size: 15px;
+  line-height: 18.15px;
+  color: $color-black;
+}
+
+.benefit__text {
+  font-weight: $fw-regular;
+  font-size: 15px;
+  line-height: 18.15px;
+  color: $color-black;
+}

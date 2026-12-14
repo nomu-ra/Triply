@@ -1,0 +1,221 @@
+@use "../../abstracts/_variables" as *;
+@use "../../abstracts/_mixins" as *;
+
+.place-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 450px;
+  justify-content: space-between;
+  gap: 24px;
+  padding-top: 48px;
+  padding-bottom: 48px;
+
+  @include tablet {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
+
+.place-hero__details {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding-left: 1px;
+}
+
+.place-hero__title {
+  font-weight: $fw-bold;
+  font-size: 48px;
+  line-height: 1;
+  color: $color-black;
+
+  @include tablet {
+    font-size: 38px;
+  }
+
+  @include mobile {
+    font-size: 30px;
+  }
+}
+
+.place-hero__description {
+  font-size: 20px;
+  line-height: 1.3;
+  color: $color-black;
+  margin-top: 24px;
+
+  @include mobile {
+    font-size: 16px;
+  }
+}
+
+.place-hero__rating {
+  display: flex;
+  align-items: center;
+  gap: 21px;
+  margin-top: auto;
+  margin-left: -1px;
+  padding-top: 40px;
+}
+
+.place-hero__rating-icon {
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+  color: $color-black;
+}
+
+.place-hero__rating-text {
+  font-size: 20px;
+  line-height: normal;
+  color: $color-black;
+
+  @include mobile {
+    font-size: 16px;
+  }
+}
+
+.place-hero__rating-value {
+  font-weight: $fw-bold;
+}
+
+.place-hero__separator {
+  height: 2px;
+  background-color: $color-primary;
+  margin-top: 24px;
+}
+
+.place-hero__info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px 72px;
+  margin-top: 24px;
+  padding: 4px 0 3.64px;
+}
+
+.place-hero__info-item {
+  display: flex;
+  flex-direction: column;
+  gap: 7.64px;
+}
+
+.place-hero__info-label {
+  font-weight: $fw-bold;
+  font-size: 16px;
+  line-height: 19.36px;
+  color: $color-text-secondary;
+}
+
+.place-hero__info-value {
+  font-size: 16px;
+  line-height: 19.36px;
+  color: $color-black;
+}
+
+// --- Галерея ---
+
+.place-hero__gallery {
+  width: 100%;
+  max-width: 450px;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.place-hero__gallery-track {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  column-gap: 20px;
+  row-gap: 12px;
+}
+
+.place-hero__slide {
+  min-width: 0;
+  aspect-ratio: 100 / 78;
+  overflow: hidden;
+  border-radius: 9px;
+}
+
+.place-hero__slide:first-child {
+  grid-column: 1 / -1;
+  aspect-ratio: 450 / 210;
+}
+
+.place-hero__slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.place-hero__slider-controls {
+  display: none;
+}
+
+// --- Мобильный слайдер ---
+
+@media (max-width: 767px) {
+  .place-hero__gallery {
+    max-width: 100%;
+  }
+
+  .place-hero__gallery-track {
+    display: flex;
+    width: 100%;
+    gap: 0;
+    transition: transform 0.35s ease;
+    will-change: transform;
+  }
+
+  .place-hero__slide,
+  .place-hero__slide:first-child {
+    flex: 0 0 100%;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+  }
+
+  .place-hero__slider-controls {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-top: 12px;
+  }
+
+  .place-hero__slider-controls > button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 36px;
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: $color-primary;
+    color: $color-white;
+    font-size: 25px;
+    line-height: 1;
+    cursor: pointer;
+  }
+
+  .place-hero__slider-dots {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .place-hero__slider-dots button {
+    width: 8px;
+    height: 8px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: #c8d2d2;
+    cursor: pointer;
+  }
+
+  .place-hero__slider-dots button.is-active {
+    background: $color-primary;
+    transform: scale(1.25);
+  }
+}

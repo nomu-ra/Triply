@@ -1,0 +1,142 @@
+
+@use "../../abstracts/_variables" as *;
+@use "../../abstracts/_mixins" as *;
+
+.error-page {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 1fr;
+  min-height: 100vh;
+  overflow: hidden;
+  background-color: $color-black;
+}
+
+.error-page__backdrop {
+  grid-area: 1 / 1;
+  width: 100%;
+  height: 100%;
+
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.15) 0%,
+      rgba(0, 0, 0, 0.35) 40%,
+      rgba(0, 0, 0, 0.75) 75%,
+      rgba(0, 0, 0, 0.95) 100%
+    ),
+    url('../img/error/error-bg.jpg');
+
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.error-page__content {
+  grid-area: 1 / 1;
+  align-self: center;
+  justify-self: end;
+  width: 417px;
+  max-width: 90%;
+  margin-right: 10.5%;
+  padding: 0;
+  color: $color-white;
+  background: transparent;
+}
+
+// Номер 404
+
+.error-page__code {
+  height: auto;
+  font-family: 'Abel', $font-primary;
+  font-weight: $fw-regular;
+  font-size: 300px;
+  line-height: 0.95;
+  color: $color-white;
+
+  @include tablet {
+    font-size: 220px;
+  }
+
+  @include mobile {
+    font-size: 150px;
+  }
+
+  @include mobile-small {
+    font-size: 120px;
+  }
+}
+
+.error-page__code-accent {
+  color: #7bfffb;
+}
+
+// Заголовок
+
+.error-page__title {
+  max-width: 417px;
+  font-weight: $fw-bold;
+  font-size: 48px;
+  line-height: 1.2;
+  margin-top: 12px;
+
+  @include tablet {
+    font-size: 40px;
+  }
+
+  @include mobile {
+    font-size: 30px;
+    margin-top: 12px;
+  }
+}
+
+// Описание
+
+.error-page__text {
+  font-size: 24px;
+  line-height: 1.2;
+  margin-top: 24px;
+
+  @include tablet {
+    font-size: 20px;
+  }
+
+  @include mobile {
+    font-size: 16px;
+    margin-top: 16px;
+  }
+}
+
+// Кнопка
+
+.error-page__button {
+  @include button-reset;
+  @include flex-center;
+  width: 100%;
+  height: 72px;
+  margin-top: 38px;
+  font-weight: $fw-bold;
+  font-size: 20px;
+  line-height: 1;
+  color: $color-white;
+  border: 3px solid $color-white;
+  border-radius: 45px;
+  transition: background-color $transition-base, color $transition-base;
+
+  &:hover {
+    background-color: $color-white;
+    color: #05050a;
+  }
+
+  @include tablet {
+    max-width: 400px;
+    height: 66px;
+    font-size: 19px;
+  }
+
+  @include mobile {
+    width: 100%;
+    height: 58px;
+    font-size: 16px;
+    margin-top: 26px;
+  }
+}

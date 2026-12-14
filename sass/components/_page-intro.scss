@@ -1,0 +1,68 @@
+@use "../abstracts/_variables" as *;
+@use "../abstracts/_mixins" as *;
+
+// ==========================================================================
+// Block: page-intro
+// Заголовок + описание + поиск в верхней части страницы-каталога
+// (переиспользуемый блок для страниц со списками: "Направления" и т.п.)
+// ==========================================================================
+
+.page-intro__row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.page-intro__text {
+  max-width: 460px;
+}
+
+.page-intro__title {
+  font-weight: $fw-bold;
+  font-size: 36px;
+  line-height: normal;
+  color: $color-heading;
+
+  @include tablet {
+    font-size: 30px;
+  }
+
+  @include mobile {
+    font-size: 24px;
+  }
+}
+
+.page-intro__description {
+  margin-top: 16px;
+  font-family: $font-primary;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 30px;
+  color: $color-text-description;
+  max-width: 416px;
+
+  @include tablet {
+    font-size: 18px;
+    line-height: 26px;
+  }
+
+  @include mobile {
+    font-size: 15px;
+    line-height: 22px;
+  }
+}
+
+.page-intro__search {
+  flex-shrink: 0;
+  margin-top: 40px;
+
+  @include desktop-wide {
+    margin-right: 1px;
+  }
+
+  @include tablet {
+    max-width: 100%;
+  }
+}

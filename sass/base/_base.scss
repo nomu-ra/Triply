@@ -1,0 +1,25 @@
+@use "../abstracts/_variables" as *;
+@use "../abstracts/_mixins" as *;
+
+// ==========================================================================
+// Base
+// ==========================================================================
+
+body {
+  font-family: $font-primary;
+  font-weight: $fw-regular;
+  color: $color-text;
+  background-color: $color-bg;
+}
+
+.container {
+  width: 100%;
+  max-width: $container-max-width + ($container-padding * 2);
+  margin-inline: auto;
+  padding-inline: $container-padding;
+}
+
+// Утилита для скрытия визуально (доступность)
+.visually-hidden {
+  @include visually-hidden;
+}

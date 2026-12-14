@@ -1,0 +1,112 @@
+@use "../abstracts/_variables" as *;
+@use "../abstracts/_mixins" as *;
+
+// ==========================================================================
+// Block: bento-card
+// Карточка направления в сетке "Направления" (378×245 в макете).
+// Отступы заданы в % от размера карточки — так пропорции остаются точными
+// при масштабировании на брейкпоинтах (aspect-ratio сохраняется).
+// ==========================================================================
+
+// Все слои (фото, градиент, лайк, подпись) уложены в одну ячейку grid
+// (grid-area: 1 / 1) вместо position:absolute — накладываются друг на друга
+// естественным образом. Положение внутри ячейки — align-self/justify-self +
+// margin. Точка начала градиента-оверлея (было top: 36.7%) встроена прямо в
+// стоп-точки, т.к. слой теперь растянут на всю карточку.
+.bento-card {
+  display: grid;
+  // minmax(0, 1fr) вместо 1fr — иначе по умолчанию min-height:auto у
+  // grid-элемента с картинкой внутри может "раздуть" трек до собственных
+  // пропорций изображения, если они отличаются от aspect-ratio карточки
+  // (баг встретился на карточках отелей страницы Рима — см. hotel-card).
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr);
+  width: 100%;
+  aspect-ratio: 378 / 245;
+  border-radius: $radius-lg;
+  overflow: hidden;
+  background-color: $color-white;
+}
+
+.bento-card__image {
+  grid-area: 1 / 1;
+  display: block;
+  min-width: 0;
+  min-height: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.bento-card__overlay {
+  grid-area: 1 / 1;
+  // промежуточные точки повторяют смешивание цвета в Figma (без premultiplied alpha)
+  background: linear-gradient(
+    180deg,
+    rgba(217, 217, 217, 0) 0%,
+    rgba(217, 217, 217, 0) 36.73%,
+    rgba(184, 184, 184, 0.152) 43.34%,
+    rgba(151, 151, 151, 0.303) 49.96%,
+    rgba(118, 118, 118, 0.455) 56.57%,
+    rgba(85, 85, 85, 0.607) 63.19%,
+    rgba(64, 64, 64, 0.708) 72.02%,
+    rgba(42, 42, 42, 0.808) 80.84%,
+    rgba(21, 21, 21, 0.904) 90.42%,
+    rgba(0, 0, 0, 1) 100%
+  );
+  pointer-events: none;
+}
+
+.bento-card__like {
+  @include button-reset;
+  @include flex-center;
+  grid-area: 1 / 1;
+  align-self: start;
+  justify-self: end;
+  width: 38px;
+  height: 38px;
+  margin: 16px 16px 0 0;
+}
+
+.bento-card__like-icon {
+  width: 100%;
+  height: 100%;
+}
+
+.bento-card__body {
+  grid-area: 1 / 1;
+  align-self: start;
+  // лево/право: 24/378 (% от ширины — как в исходнике)
+  // верх: было top: 56.3% (138/245, % от высоты) → 138/378 = 36.51% (% от
+  // ширины, т.к. margin считается от ширины контейнера, а не от высоты)
+  margin: 36.51% 6.35% 0 6.35%;
+  display: flex;
+  flex-direction: column;
+  color: $color-white;
+}
+
+.bento-card__title {
+  display: block;
+  font-weight: $fw-bold;
+  font-size: 24px;
+  line-height: normal;
+
+  @include mobile {
+    font-size: 20px;
+  }
+}
+
+.bento-card__subtitle {
+  display: block;
+  font-weight: $fw-regular;
+  font-size: 16px;
+  line-height: 19.36px;
+  margin-top: 7px;
+
+  @include mobile {
+    font-size: 14px;
+    // На узких экранах карточка (aspect-ratio) невысокая — обрезаем
+    // описание до 2 строк, чтобы текст не вылезал за пределы карточки.
+    @include line-clamp(2);
+  }
+}

@@ -1,0 +1,20 @@
+@use "sass:color";
+@use '../abstracts/mixins' as *;
+@use '../abstracts/variables' as *;
+
+// ==========================================================================
+// Block: filter-tabs
+// Табы-фильтры (блок "Вдохновись идеями для поездок")
+// ==========================================================================
+
+.filter-tabs {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  cursor: pointer;
+
+  @include mobile {
+    gap: 12px;
+  }
+}

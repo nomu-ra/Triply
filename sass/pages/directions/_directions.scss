@@ -1,0 +1,86 @@
+@use "sass:color";
+@use "../../abstracts/_variables" as *;
+@use "../../abstracts/_mixins" as *;
+
+// ==========================================================================
+// Layout страницы "Направления"
+// Ритм между секциями — 48px (32px на мобильных), как в макете.
+// ==========================================================================
+
+.intro {
+  padding-top: 32px;
+
+  @include mobile {
+    padding-top: 24px;
+  }
+}
+
+.filters-section {
+  margin-top: 48px;
+
+  @include mobile {
+    margin-top: 24px;
+  }
+}
+
+.bento {
+  margin-top: 40px; // по Figma зазор от тегов-фильтров до сетки карточек — 40px (384 - 344)
+  padding-bottom: 48px;
+
+  @include mobile {
+    margin-top: 20px;
+    padding-bottom: 32px;
+  }
+}
+
+.bento__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 378px));
+  gap: 32px;
+
+  @include tablet {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+
+  @include mobile {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
+
+.load-more {
+  display: flex;
+  justify-content: center;
+  margin-top: 49px;
+
+  @include mobile {
+    margin-top: 32px;
+  }
+}
+
+.load-more__btn {
+  @include button-reset;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 224px;
+  height: 72px;
+  border-radius: 36px;
+  border: 3px solid $color-primary;
+  background-color: $color-load-more-bg;
+  font-size: 20px;
+  color: $color-black;
+  transition: background-color $transition-base;
+
+  &:hover {
+    background-color: color.adjust($color-load-more-bg, $lightness: -4%);
+  }
+
+  @include mobile {
+    width: 100%;
+    max-width: 224px;
+    height: 56px;
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Triply — Направления</title>
+  <meta name="description" content="Выбирайте страну и город и начинайте планировать своё путешествие с Triply">
+  <link rel="stylesheet" href="../css/main.css">
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="container header__container">
+      <a href="index.html" class="header__logo"><img src="../img/icons/logoo.svg" alt=""></a>
+
+      <input type="checkbox" id="burgerToggle" class="header__burger-checkbox visually-hidden">
+
+      <nav class="header__nav" id="headerNav">
+        <ul class="header__list">
+          <li class="header__item">
+            <a href="../index.html" class="header__nav-link">Главная</a>
+          </li>
+          <li class="header__item">
+            <a href="directions.html" class="header__nav-link">Направления</a>
+          </li>
+          <li class="header__item">
+            <a href="404.html" class="header__nav-link">Планировщик</a>
+          </li>
+          <li class="header__item">
+            <a href="404.html" class="header__nav-link">Журнал</a>
+          </li>
+          <li class="header__item">
+            <a href="404.html" class="header__nav-link">О нас</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <button type="button" class="header__action-btn" aria-label="Избранное">
+          <img src="../img/icons/icon-heart.svg" alt="" class="header__wishlist-icon">
+        </button>
+        <a href="registration.html" class="header__profile">
+          <img src="../img/common/profile.jpg" alt="Профиль пользователя">
+        </a>
+        <label for="burgerToggle" class="header__action-btn header__burger" aria-label="Открыть меню">
+          <img src="../img/icons/icon-menu.svg" alt="" class="header__burger-icon">
+        </label>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="intro">
+      <div class="container">
+        <div class="page-intro">
+          <div class="page-intro__row">
+            <div class="page-intro__text">
+              <h1 class="page-intro__title">Направления</h1>
+              <p class="page-intro__description">Выбирайте страну и город и начинайте планировать своё путешествие</p>
+            </div>
+
+            <form class="search-form search-form--outline page-intro__search" action="#" method="get">
+              <label for="destSearch" class="visually-hidden">Куда вы хотите отправиться?</label>
+              <input type="search" id="destSearch" name="q" class="search-form__input"
+                placeholder="Куда вы хотите отправиться?">
+              <button type="submit" class="search-form__submit" aria-label="Найти">
+                <img src="../img/icons/icon-search.svg" alt="" class="search-form__icon">
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="filters-section">
+      <div class="container">
+        <div class="filter-tabs">
+          <a href="#" class="btn btn--primary">Все</a>
+          <a href="#" class="btn btn--outline">Пляжный отдых</a>
+          <a href="#" class="btn btn--outline">Горы</a>
+          <a href="#" class="btn btn--outline">Города</a>
+          <a href="#" class="btn btn--outline">Приключения</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="bento">
+      <div class="container">
+        <ul class="bento__grid">
+          <li>
+            <a href="destination.html" class="bento-card">
+              <img src="../img/directions/bento-1.jpg" alt="Рим, Италия" class="bento-card__image">
+              <span class="bento-card__overlay"></span>
+              <span class="bento-card__like" role="button" aria-label="В избранное" aria-pressed="false">
+                <img src="../img/icons/icon-heart-card.svg" alt="" class="bento-card__like-icon">
+              </span>
+              <span class="bento-card__body">
+                <span class="bento-card__title">Рим, Италия</span>
+                <span class="bento-card__subtitle">Вечный город с богатой историей и античной архитектурой.</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a href="404.html" class="bento-card">
+              <img src="../img/directions/bento-2.jpg" alt="Париж, Франция" class="bento-card__image">
+              <span class="bento-card__overlay"></span>
+              <span class="bento-card__like" role="button" aria-label="В избранное" aria-pressed="false">
+                <img src="../img/icons/icon-heart-card.svg" alt="" class="bento-card__like-icon">
+              </span>
+              <span class="bento-card__body">
+                <span class="bento-card__title">Париж, Франция</span>
+                <span class="bento-card__subtitle">Город романтики, искусства, архитектуры и уютных улочек.</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a href="404.html" class="bento-card">
+              <img src="../img/directions/bento-3.jpg" alt="Мальдивы" class="bento-card__image">
+              <span class="bento-card__overlay"></span>
+              <span class="bento-card__like" role="button" aria-label="В избранное" aria-pressed="false">
+                <img src="../img/icons/icon-heart-card.svg" alt="" class="bento-card__like-icon">
+              </span>
+              <span class="bento-card__body">
+                <span class="bento-card__title">Мальдивы</span>
+                <span class="bento-card__subtitle">Белоснежные пляжи и спокойный отдых среди океана.</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a href="404.html" class="bento-card">
+              <img src="../img/directions/bento-4.jpg" alt="Дубай, ОАЭ" class="bento-card__image">
+              <span class="bento-card__overlay"></span>
+              <span class="bento-card__like" role="button" aria-label="В избранное" aria-pressed="false">
+                <img src="../img/icons/icon-heart-card.svg" alt="" class="bento-card__like-icon">
+              </span>
+              <span class="bento-card__body">
+                <span class="bento-card__title">Дубай, ОАЭ</span>
+                <span class="bento-card__subtitle">Современный мегаполис, роскошные отели и пустыня.</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a href="404.html" class="bento-card">
+              <img src="../img/directions/bento-5.jpg" alt="Швейцарские Альпы" class="bento-card__image">
+              <span class="bento-card__overlay"></span>
+              <span class="bento-card__like" role="button" aria-label="В избранное" aria-pressed="false">
+                <img src="../img/icons/icon-heart-card.svg" alt="" class="bento-card__like-icon">
+              </span>
+              <span class="bento-card__body">
+                <span class="bento-card__title">Швейцарские Альпы</span>
+                <span class="bento-card__subtitle">Величественные горы, чистые озёра и незабываемые панорамные
+                  виды.</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a href="404.html" class="bento-card">
+              <img src="../img/directions/bento-6.jpg" alt="Токио, Япония" class="bento-card__image">
+              <span class="bento-card__overlay"></span>
+              <span class="bento-card__like" role="button" aria-label="В избранное" aria-pressed="false">
+                <img src="../img/icons/icon-heart-card.svg" alt="" class="bento-card__like-icon">
+              </span>
+              <span class="bento-card__body">
+                <span class="bento-card__title">Токио, Япония</span>
+                <span class="bento-card__subtitle">Яркий мегаполис, где древние традиции встречаются с технологиями
+                  будущего.</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a href="404.html" class="bento-card">
+              <img src="../img/directions/bento-7.jpg" alt="Санья, Китай" class="bento-card__image">
+              <span class="bento-card__overlay"></span>
+              <span class="bento-card__like" role="button" aria-label="В избранное" aria-pressed="false">
+                <img src="../img/icons/icon-heart-card.svg" alt="" class="bento-card__like-icon">
+              </span>
+              <span class="bento-card__body">
+                <span class="bento-card__title">Санья, Китай</span>
+                <span class="bento-card__subtitle">Тропический остров Хайнань, песчаные пляжи и экзотическая
+                  природа.</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a href="404.html" class="bento-card">
+              <img src="../img/directions/bento-8.jpg" alt="Пхукет, Таиланд" class="bento-card__image">
+              <span class="bento-card__overlay"></span>
+              <span class="bento-card__like" role="button" aria-label="В избранное" aria-pressed="false">
+                <img src="../img/icons/icon-heart-card.svg" alt="" class="bento-card__like-icon">
+              </span>
+              <span class="bento-card__body">
+                <span class="bento-card__title">Пхукет, Таиланд</span>
+                <span class="bento-card__subtitle">Экзотические острова, тропические пляжи и яркие приключения.</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a href="404.html" class="bento-card">
+              <img src="../img/directions/bento-9.jpg" alt="Барселона, Испания" class="bento-card__image">
+              <span class="bento-card__overlay"></span>
+              <span class="bento-card__like" role="button" aria-label="В избранное" aria-pressed="false">
+                <img src="../img/icons/icon-heart-card.svg" alt="" class="bento-card__like-icon">
+              </span>
+              <span class="bento-card__body">
+                <span class="bento-card__title">Барселона, Испания</span>
+                <span class="bento-card__subtitle">Солнечный город, море, необычная архитектура и насыщенная культурная
+                  жизнь.</span>
+              </span>
+            </a>
+          </li>
+        </ul>
+
+        <div class="load-more">
+          <a href="#" class="load-more__btn">Загрузить еще</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__newsletter">
+        <p class="footer__newsletter-title">Получайте вдохновение и лучшие предложения</p>
+
+        <form class="footer__subscribe-form" action="#" method="post">
+          <label for="footerEmail" class="visually-hidden">Введите ваш e-mail</label>
+          <input type="email" id="footerEmail" name="email" class="footer__subscribe-input"
+            placeholder="Введите ваш  e-mail">
+          <button type="submit" class="footer__subscribe-btn">Подписаться</button>
+        </form>
+      </div>
+
+      <div class="footer__main">
+        <div class="footer__about">
+          <p class="footer__about-text"><span class="footer__logo-name">Triply</span> - ваш надежный помощник в
+            планировании путешествий мечты.</p>
+          <div class="footer__socials">
+            <a href="404.html" class="footer__social-link" aria-label="Мы в Instagram">
+              <img src="../img/icons/icon-social-2.svg" alt="">
+            </a>
+            <a href="404.html" class="footer__social-link" aria-label="Мы в Telegram">
+              <img src="../img/icons/icon-social-1.svg" alt="">
+            </a>
+            <a href="404.html" class="footer__social-link" aria-label="Мы в Twitter">
+              <img src="../img/icons/logo-footer.svg" alt="">
+            </a>
+          </div>
+        </div>
+
+        <div class="footer__column footer__column--company">
+          <p class="footer__column-title">Компания</p>
+          <ul class="footer__column-list">
+            <li><a href="404.html" class="footer__column-link">О нас</a></li>
+            <li><a href="404.html" class="footer__column-link">Блог</a></li>
+            <li><a href="404.html" class="footer__column-link">Карьера</a></li>
+            <li><a href="404.html" class="footer__column-link">Контакты</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__column">
+          <p class="footer__column-title">Поддержка</p>
+          <ul class="footer__column-list">
+            <li><a href="404.html" class="footer__column-link">Помощь</a></li>
+            <li><a href="404.html" class="footer__column-link">Условия использования</a></li>
+            <li><a href="404.html" class="footer__column-link">Конфиденциальность</a></li>
+            <li><a href="404.html" class="footer__column-link">Возврат средств</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__column footer__column--app">
+          <p class="footer__column-title">Приложение</p>
+          <ul class="footer__column-list">
+            <li><a href="404.html" class="footer__column-link">App Store</a></li>
+            <li><a href="404.html" class="footer__column-link">Google Play</a></li>
+            <li><a href="404.html" class="footer__column-link">AppGallery</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copyright">© 2026 MFolder. All rights reserved. Privacy Policy • Terms of Service • by
+          no_omura</p>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" aria-label="Наверх">
+    <svg class="back-to-top__icon" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"
+      aria-hidden="true">
+      <path d="M10 15.83V4.17M10 4.17L4.17 10M10 4.17L15.83 10" stroke="#ffffff" stroke-width="2" stroke-linecap="round"
+        stroke-linejoin="round" />
+    </svg>
+  </button>
+
+  <script src="../js/favorites.js"></script>
+  <script src="../js/directions.js"></script>
+</body>
+
+</html>

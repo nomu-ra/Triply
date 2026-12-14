@@ -1,0 +1,106 @@
+@use "../../abstracts/_variables" as *;
+@use "../../abstracts/_mixins" as *;
+
+// ==========================================================================
+// Block: hero
+// Точные отступы сверены с Figma: контейнер начинается через 19px после
+// header (y=119 при header h=100), содержимое центрировано по вертикали
+// блоком высотой 309px (113 + 10 + 62 + 52 + 72).
+// ==========================================================================
+
+.hero {
+  padding-top: 19px;
+
+  @include mobile {
+    padding-top: 16px;
+  }
+}
+
+// Фото и текстовый блок уложены в одну ячейку grid (grid-area: 1 / 1) вместо
+// position:absolute. Вертикальное центрирование контента — align-items:center
+// на контейнере (замена top:50%+translateY(-50%)); левый отступ — justify-self:start
+// + margin-left (замена left:122px).
+.hero__container {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 1fr;
+  align-items: center;
+  height: 509px;
+  border-radius: $radius-md;
+  overflow: hidden;
+  background-color: #e9e9e9;
+
+  @include tablet {
+    height: 420px;
+  }
+
+  @include mobile {
+    height: 480px;
+  }
+}
+
+.hero__image {
+  grid-area: 1 / 1;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero__content {
+  grid-area: 1 / 1;
+  justify-self: start;
+  width: 100%;
+  max-width: 497px;
+  margin-left: 122px;
+  display: flex;
+  flex-direction: column;
+
+  @include tablet {
+    margin-left: 40px;
+    max-width: calc(100% - 80px);
+  }
+
+  @include mobile {
+    margin-left: 20px;
+    max-width: calc(100% - 40px);
+  }
+}
+
+.hero__title {
+  font-weight: $fw-bold;
+  font-size: 48px;
+  line-height: 56px;
+  color: $color-white;
+  max-width: 417px; // по Figma заголовок уже, чем подзаголовок (417 vs 497)
+  margin-bottom: 10px; // ровно как в макете: зазор между заголовком и подзаголовком
+
+  @include tablet {
+    font-size: 36px;
+    line-height: 1.2;
+  }
+
+  @include mobile {
+    font-size: 26px;
+    margin-bottom: 8px;
+  }
+}
+
+.hero__subtitle {
+  font-weight: $fw-regular;
+  font-size: 24px;
+  line-height: 31px;
+  color: $color-white;
+  max-width: 497px; // по Figma подзаголовок шире заголовка (497 vs 417)
+  margin-bottom: 52px; // зазор между подзаголовком и формой поиска
+
+  @include tablet {
+    font-size: 18px;
+    line-height: 1.3;
+    margin-bottom: 32px;
+  }
+
+  @include mobile {
+    font-size: 15px;
+    margin-bottom: 20px;
+  }
+}

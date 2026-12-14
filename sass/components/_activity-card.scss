@@ -1,0 +1,48 @@
+@use "../abstracts/_variables" as *;
+
+// ==========================================================================
+// Block: activity-card
+// ==========================================================================
+
+.activity-card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-height: 126px;
+  padding: 16px 19px;
+  background-color: #e9f9f8;
+  border-radius: $radius-lg;
+}
+
+.activity-card__title {
+  font-weight: $fw-bold;
+  font-size: 16px;
+  line-height: 19.36px;
+  color: $color-black;
+  margin-bottom: 14.64px;
+  overflow-wrap: break-word;
+}
+
+.activity-card__text {
+  font-size: 16px;
+  color: $color-text-secondary;
+  line-height: 19.36px;
+  overflow-wrap: break-word;
+}
+
+// Ширина текстовых блоков как в макете: от неё зависят переносы строк
+.activity-card:nth-child(1) .activity-card__text {
+  max-width: 216px;
+}
+
+.activity-card:nth-child(2) .activity-card__text {
+  max-width: 221px;
+}
+
+.activity-card:nth-child(3) .activity-card__text {
+  max-width: 163px;
+}
+
+.activity-card:nth-child(4) .activity-card__text {
+  max-width: 150px;
+}

@@ -1,0 +1,176 @@
+@use "../../abstracts/_variables" as *;
+@use "../../abstracts/_mixins" as *;
+
+// ==========================================================================
+// Block: login
+// Страница входа: слева форма, справа фото на всю высоту (сплит-экран).
+// (Файл переиспользован со страницы «Регистрация» — по требованию заказчика
+// «Регистрация» заменена на «Вход».)
+//
+// ВАЖНО: в макете Figma справа — декоративное фото со сложной фигурной
+// маской. Сам файл изображения скачать не удалось (хостинг ассетов Figma
+// недоступен из песочницы — сетевые ограничения), поэтому используется уже
+// имеющееся в проекте фото (hero.jpg) с простым скруглением вместо
+// фигурной маски. Замените .login__media-img на нужное изображение.
+// ==========================================================================
+
+.login {
+  display: flex;
+  min-height: 100vh;
+  background-color: $color-white;
+
+  @include tablet {
+    flex-direction: column;
+  }
+}
+
+.login__panel {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 50%;
+  min-width: 0;
+  padding-top: 24px;
+
+  @include tablet {
+    flex: 1 1 auto;
+  }
+}
+
+.login__back {
+  display: flex;
+  align-items: center;
+  align-self: flex-start;
+  gap: 10px;
+  padding-inline: 24px;
+  font-weight: $fw-bold;
+  font-size: 20px;
+  line-height: normal;
+  color: $color-black;
+
+  @include tablet {
+    padding: 20px 20px 0;
+    font-size: 18px;
+  }
+
+  @include mobile {
+    font-size: 16px;
+  }
+}
+
+.login__back-icon {
+  width: 32px;
+  height: 32px;
+
+  @include mobile {
+    width: 16px;
+    height: 16px;
+  }
+}
+
+.login__body {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  padding: 35px 80px 60px;
+
+  @include tablet {
+    padding: 32px 40px 48px;
+  }
+
+  @include mobile {
+    padding: 24px 20px 32px;
+  }
+}
+
+.login__heading {
+  font-weight: $fw-bold;
+  font-size: 46px;
+  line-height: normal;
+  text-align: center;
+  color: $color-black;
+  max-width: 531px;
+  margin-inline: auto;
+  margin-bottom: 24px;
+
+  @include tablet {
+    font-size: 34px;
+  }
+
+  @include mobile {
+    font-size: 26px;
+  }
+}
+
+.login__accent {
+  color: $color-primary;
+}
+
+.login__subheading {
+  font-size: 24px;
+  line-height: normal;
+  text-align: center;
+  color: $color-black;
+  max-width: 531px;
+  margin-inline: auto;
+  margin-bottom: 36px;
+
+  @include tablet {
+    font-size: 20px;
+    margin-bottom: 32px;
+  }
+
+  @include mobile {
+    font-size: 16px;
+    margin-bottom: 24px;
+  }
+}
+
+.login-form {
+  margin-inline: auto;
+  margin-bottom: 24px;
+}
+
+.login__footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  max-width: 560px;
+  margin-inline: auto;
+  font-size: 20px;
+  line-height: normal;
+  color: $color-primary;
+
+  @include tablet {
+    font-size: 18px;
+    justify-content: center;
+  }
+
+  @include mobile {
+    font-size: 16px;
+  }
+}
+
+.login__footer-link {
+  color: $color-primary;
+  text-decoration: underline;
+}
+
+// --- Фото-панель -----------------------------------------------------------
+
+.login__media {
+  flex: 1 1 50%;
+  position: relative;
+  overflow: hidden;
+
+  @include tablet {
+    display: none;
+  }
+}
+
+.login__media-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}

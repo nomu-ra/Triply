@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Triply — Путешествуй по-своему</title>
+  <meta name="description" content="Создавайте маршруты, бронируйте отели и открывайте новые места с Triply">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+  <header class="header">
+    <div class="container header__container">
+      <a href="index.html" class="header__logo"><img src="img/icons/logoo.svg" alt=""></a>
+
+      <input type="checkbox" id="burgerToggle" class="header__burger-checkbox visually-hidden">
+
+      <nav class="header__nav" id="headerNav">
+        <ul class="header__list">
+          <li class="header__item">
+            <a href="index.html" class="header__nav-link">Главная</a>
+          </li>
+          <li class="header__item">
+            <a href="pages/directions.html" class="header__nav-link">Направления</a>
+          </li>
+          <li class="header__item">
+            <a href="pages/404.html" class="header__nav-link">Планировщик</a>
+          </li>
+          <li class="header__item">
+            <a href="pages/404.html" class="header__nav-link">Журнал</a>
+          </li>
+          <li class="header__item">
+            <a href="pages/404.html" class="header__nav-link">О нас</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <button type="button" class="header__action-btn" aria-label="Избранное">
+          <img src="img/icons/icon-heart.svg" alt="" class="header__wishlist-icon">
+        </button>
+        <a href="pages/registration.html" class="header__profile">
+          <img src="img/common/profile.jpg" alt="Профиль пользователя">
+        </a>
+        <label for="burgerToggle" class="header__action-btn header__burger" aria-label="Открыть меню">
+          <img src="img/icons/icon-menu.svg" alt="" class="header__burger-icon">
+        </label>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero__container">
+          <img src="img/home/hero.jpg" alt="Путешествие мечты" class="hero__image">
+
+          <div class="hero__content">
+            <h1 class="hero__title">Путешествуй по-своему</h1>
+            <p class="hero__subtitle">Создавайте маршруты, бронируйте отели и открывайте новые места с Triply</p>
+
+            <form class="search-form" action="#" method="get">
+              <label for="heroSearch" class="visually-hidden">Куда вы хотите отправиться?</label>
+              <input type="search" id="heroSearch" name="q" class="search-form__input"
+                placeholder="Куда вы хотите отправиться?">
+              <button type="submit" class="search-form__submit" aria-label="Найти">
+                <img src="img/icons/icon-search.svg" alt="" class="search-form__icon">
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="benefits">
+      <div class="container">
+        <ul class="benefits__list">
+          <li class="benefit">
+            <div class="benefit__icon"><span class="benefit__icon-symbol">i</span></div>
+            <div class="benefit__body">
+              <p class="benefit__title">Планируйте маршрут</p>
+              <p class="benefit__text">Создавайте идеальные путешествия</p>
+            </div>
+          </li>
+          <li class="benefit">
+            <div class="benefit__icon"><span class="benefit__icon-symbol">i</span></div>
+            <div class="benefit__body">
+              <p class="benefit__title">Бронируйте легко</p>
+              <p class="benefit__text">Отели, билеты и активности в одном месте</p>
+            </div>
+          </li>
+          <li class="benefit">
+            <div class="benefit__icon"><span class="benefit__icon-symbol">i</span></div>
+            <div class="benefit__body">
+              <p class="benefit__title">Открывайте новое</p>
+              <p class="benefit__text">Лучшие места и идеи для вдохновения</p>
+            </div>
+          </li>
+          <li class="benefit">
+            <div class="benefit__icon"><span class="benefit__icon-symbol">i</span></div>
+            <div class="benefit__body">
+              <p class="benefit__title">Путешествуйте с комфортом</p>
+              <p class="benefit__text">Поддержка на каждом этапе вашей поездки</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="destinations">
+      <div class="container">
+        <h2 class="destinations__title">Популярные направления</h2>
+
+        <div class="destinations__carousel">
+          <button type="button" class="destinations__arrow destinations__arrow--prev"
+            aria-label="Предыдущие направления">
+            <svg class="destinations__arrow-icon" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true">
+              <path d="M12.5 15L7.5 10L12.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </button>
+
+          <ul class="destinations__list">
+            <li>
+              <a href="pages/404.html" class="media-card media-card--sm">
+                <img src="img/home/destination-1.jpg" alt="Направление 1" class="media-card__image">
+                <span class="media-card__overlay"></span>
+                <span class="media-card__body">
+                  <span class="media-card__title">Исландия — страна льда и огня</span>
+                  <span class="media-card__subtitle">от 1 290 €</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a href="pages/404.html" class="media-card media-card--sm">
+                <img src="img/home/destination-2.jpg" alt="Направление 2" class="media-card__image">
+                <span class="media-card__overlay"></span>
+                <span class="media-card__body">
+                  <span class="media-card__title">Венеция — романтика каналов</span>
+                  <span class="media-card__subtitle">от 590 €</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a href="pages/404.html" class="media-card media-card--sm">
+                <img src="img/home/destination-3.jpg" alt="Направление 3" class="media-card__image">
+                <span class="media-card__overlay"></span>
+                <span class="media-card__body">
+                  <span class="media-card__title">Бангкок — сердце Таиланда</span>
+                  <span class="media-card__subtitle">от 850 €</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a href="pages/404.html" class="media-card media-card--sm">
+                <img src="img/home/destination-4.jpg" alt="Направление 4" class="media-card__image">
+                <span class="media-card__overlay"></span>
+                <span class="media-card__body">
+                  <span class="media-card__title">Япония — гармония традиций</span>
+                  <span class="media-card__subtitle">от 1 490 €</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a href="pages/404.html" class="media-card media-card--sm">
+                <img src="img/home/destination-5.jpg" alt="Направление 5" class="media-card__image">
+                <span class="media-card__overlay"></span>
+                <span class="media-card__body">
+                  <span class="media-card__title">Порту — атмосфера Португалии</span>
+                  <span class="media-card__subtitle">от 690 €</span>
+                </span>
+              </a>
+            </li>
+          </ul>
+
+          <button type="button" class="destinations__arrow destinations__arrow--next"
+            aria-label="Следующие направления">
+            <svg class="destinations__arrow-icon" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true">
+              <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="trips">
+      <div class="container">
+        <h2 class="trips__title">Вдохновись идеями для поездок</h2>
+
+        <div class="trips__filters">
+          <div class="filter-tabs">
+            <a href="#" class="btn btn--primary" data-filter="all">Все</a>
+            <a href="#" class="btn btn--outline" data-filter="beach">Пляжный отдых</a>
+            <a href="#" class="btn btn--outline" data-filter="mountains">Горы</a>
+            <a href="#" class="btn btn--outline" data-filter="cities">Города</a>
+            <a href="#" class="btn btn--outline" data-filter="adventures">Приключения</a>
+          </div>
+        </div>
+
+        <div class="trips__carousel">
+          <button type="button" class="trips__arrow trips__arrow--prev" aria-label="Предыдущие идеи">
+            <svg class="trips__arrow-icon" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true">
+              <path d="M12.5 15L7.5 10L12.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </button>
+
+          <ul class="trips__list">
+            <li>
+              <div class="media-card media-card--lg">
+                <img src="img/home/card-1.jpg" alt="Идея для поездки 1" class="media-card__image">
+                <img src="img/home/card-1-overlay.jpg" alt="" class="media-card__image media-card__image--overlay">
+                <span class="media-card__overlay"></span>
+                <span class="media-card__like" role="button" aria-label="В избранное" aria-pressed="false">
+                  <img src="img/icons/icon-heart-card.svg" alt="" class="media-card__like-icon">
+                </span>
+                <span class="media-card__body">
+                  <span class="media-card__title">Название</span>
+                  <span class="media-card__subtitle">Инфо</span>
+                </span>
+              </div>
+            </li>
+            <li>
+              <div class="media-card media-card--lg">
+                <img src="img/home/card-1.jpg" alt="Идея для поездки 2" class="media-card__image">
+                <span class="media-card__overlay"></span>
+                <span class="media-card__like" role="button" aria-label="В избранное" aria-pressed="false">
+                  <img src="img/icons/icon-heart-card.svg" alt="" class="media-card__like-icon">
+                </span>
+                <span class="media-card__body">
+                  <span class="media-card__title">Название</span>
+                  <span class="media-card__subtitle">Инфо</span>
+                </span>
+              </div>
+            </li>
+            <li>
+              <div class="media-card media-card--lg">
+                <img src="img/home/card-1.jpg" alt="Идея для поездки 3" class="media-card__image">
+                <span class="media-card__overlay"></span>
+                <span class="media-card__like" role="button" aria-label="В избранное" aria-pressed="false">
+                  <img src="img/icons/icon-heart-card.svg" alt="" class="media-card__like-icon">
+                </span>
+                <span class="media-card__body">
+                  <span class="media-card__title">Название</span>
+                  <span class="media-card__subtitle">Инфо</span>
+                </span>
+              </div>
+            </li>
+          </ul>
+
+          <button type="button" class="trips__arrow trips__arrow--next" aria-label="Следующие идеи">
+            <svg class="trips__arrow-icon" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true">
+              <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__newsletter">
+        <p class="footer__newsletter-title">Получайте вдохновение и лучшие предложения</p>
+
+        <form class="footer__subscribe-form" action="#" method="post">
+          <label for="footerEmail" class="visually-hidden">Введите ваш e-mail</label>
+          <input type="email" id="footerEmail" name="email" class="footer__subscribe-input"
+            placeholder="Введите ваш  e-mail">
+          <button type="submit" class="footer__subscribe-btn">Подписаться</button>
+        </form>
+      </div>
+
+      <div class="footer__main">
+        <div class="footer__about">
+          <p class="footer__about-text"><span class="footer__logo-name">Triply</span> - ваш надежный помощник в
+            планировании путешествий мечты.</p>
+          <div class="footer__socials">
+            <a href="pages/404.html" class="footer__social-link" aria-label="Мы в Instagram">
+              <img src="img/icons/icon-social-2.svg" alt="">
+            </a>
+            <a href="pages/404.html" class="footer__social-link" aria-label="Мы в Telegram">
+              <img src="img/icons/icon-social-1.svg" alt="">
+            </a>
+            <a href="pages/404.html" class="footer__social-link" aria-label="Мы в Twitter">
+              <img src="img/icons/logo-footer.svg" alt="">
+            </a>
+          </div>
+        </div>
+
+        <div class="footer__column footer__column--company">
+          <p class="footer__column-title">Компания</p>
+          <ul class="footer__column-list">
+            <li><a href="pages/404.html" class="footer__column-link">О нас</a></li>
+            <li><a href="pages/404.html" class="footer__column-link">Блог</a></li>
+            <li><a href="pages/404.html" class="footer__column-link">Карьера</a></li>
+            <li><a href="pages/404.html" class="footer__column-link">Контакты</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__column">
+          <p class="footer__column-title">Поддержка</p>
+          <ul class="footer__column-list">
+            <li><a href="pages/404.html" class="footer__column-link">Помощь</a></li>
+            <li><a href="pages/404.html" class="footer__column-link">Условия использования</a></li>
+            <li><a href="pages/404.html" class="footer__column-link">Конфиденциальность</a></li>
+            <li><a href="pages/404.html" class="footer__column-link">Возврат средств</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__column footer__column--app">
+          <p class="footer__column-title">Приложение</p>
+          <ul class="footer__column-list">
+            <li><a href="pages/404.html" class="footer__column-link">App Store</a></li>
+            <li><a href="pages/404.html" class="footer__column-link">Google Play</a></li>
+            <li><a href="pages/404.html" class="footer__column-link">AppGallery</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copyright">© 2026 MFolder. All rights reserved. Privacy Policy • Terms of Service • by
+          no_omura</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/favorites.js"></script>
+  <script src="js/carousel.js"></script>
+  <script src="js/home.js"></script>
+</body>
+
+</html>
