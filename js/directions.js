@@ -1,12 +1,12 @@
 document.addEventListener('DOMContentLoaded', function () {
-  var grid = document.querySelector('.bento__grid');
-  var loadMoreBtn = document.querySelector('.load-more__btn');
+  const grid = document.querySelector('.bento__grid');
+  const loadMoreBtn = document.querySelector('.load-more__btn');
 
   if (grid && loadMoreBtn) {
     loadMoreBtn.addEventListener('click', function (event) {
       event.preventDefault();
 
-      var cards = grid.querySelectorAll('li');
+      const cards = grid.querySelectorAll('li');
 
       cards.forEach(function (card) {
         grid.appendChild(card.cloneNode(true));
@@ -14,10 +14,10 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   }
 
-  var backToTopBtn = document.querySelector('.back-to-top');
+  const backToTopBtn = document.querySelector('.back-to-top');
 
   if (backToTopBtn) {
-    var toggleBackToTop = function () {
+    const toggleBackToTop = function () {
       if (window.scrollY > 400) {
         backToTopBtn.classList.add('is-visible');
       } else {

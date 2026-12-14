@@ -1,5 +1,5 @@
 document.addEventListener('click', function (event) {
-  var like = event.target.closest('.bento-card__like, .media-card__like, .hotel-card__like');
+  const like = event.target.closest('.bento-card__like, .media-card__like, .hotel-card__like');
 
   if (!like) {
     return;
@@ -7,8 +7,8 @@ document.addEventListener('click', function (event) {
 
   event.preventDefault();
 
-  var icon = like.querySelector('img');
-  var isActive = like.classList.toggle('is-active');
+  const icon = like.querySelector('img');
+  const isActive = like.classList.toggle('is-active');
 
   if (isActive) {
     icon.src = icon.src.replace('icon-heart-card.svg', 'icon-heart-card-active.svg');

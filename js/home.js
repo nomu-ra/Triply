@@ -44,4 +44,29 @@ document.addEventListener('DOMContentLoaded', function () {
       });
     });
   }
+
+  const searchForm = document.querySelector('.search-form');
+  const searchInput = document.querySelector('.search-form__input');
+
+  if (searchForm && searchInput) {
+    searchForm.addEventListener('submit', function (event) {
+      event.preventDefault();
+
+      const query = searchInput.value
+        .trim()
+        .toLowerCase()
+        .replace(/ё/g, 'е');
+
+      if (
+        query === 'рим' ||
+        query === 'рим, италия' ||
+        query === 'рим италия' ||
+        query === 'rome'
+      ) {
+        window.location.href = 'pages/destination.html';
+      } else if (query !== '') {
+        alert('Такое направление пока не найдено.');
+      }
+    });
+  }
 });
